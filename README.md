@@ -39,4 +39,4 @@ Dégeler uniquement la tête n'est pas interessant. Bien qu'il commence avec de 
 Matrice de confusion
 -
 
-Bien que notre répartition ne soit pas très équilibrer, la matrice de confusion (du 4e layer unfreeze) nous montre que le modèle arrive tout de même a travailler et identifier correctement nos feuilles. On voit cependant qu'il confond régulièrement les feuilles des différents pommiers (ce qui est assez logique en soit puisqu'elles sont très similaires)
+Bien que notre répartition ne soit pas très équilibrée, la matrice de confusion (du 4e layer unfreeze) nous montre que le modèle arrive tout de même a travailler et identifier correctement nos feuilles. On voit cependant qu'il confond régulièrement les feuilles des différents pommiers (ce qui est assez logique en soit puisqu'elles sont très similaires)
