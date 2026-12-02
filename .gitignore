@@ -1,0 +1,33 @@
+# --------------------------------------------------------------------------
+# Kept in git on purpose: */runs/  (TensorBoard logs: loss, accuracy and
+# confusion matrices of every experiment, ~6 MB). Clone the repo and run
+#   tensorboard --logdir leaf/runs     (or cifar10/runs)
+# to see all the results without downloading data or training anything.
+# --------------------------------------------------------------------------
+
+# Datasets: several GB, downloaded and decoded automatically by the scripts
+data/
+*.parquet
+*.part
+
+# Model weights: large, re-created by training
+checkpoints/
+*.pt
+*.pth
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Make sure the TensorBoard results are never ignored
+!runs/
+!runs/**
